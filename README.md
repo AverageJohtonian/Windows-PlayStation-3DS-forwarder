@@ -18,7 +18,7 @@ So instead of sticking with outdated RetroArch's cores, I made my own PSX3D core
 
 ## Usage
 
-1. Extract the complete ZIP archive.
+1. Grab the latest release and extract it.
 2. Run Start.bat.
 3. Select Check build environment, you only have to do this your first time.
 4. Select Build a game CIA.
