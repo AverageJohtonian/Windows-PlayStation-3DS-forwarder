@@ -15,6 +15,31 @@ So instead of sticking with outdated RetroArch's cores, I made my own PSX3D core
 - .IMG
 - .MDF
 - .BIN
+- .SBI
+
+### LibCrypt
+#### If your game has LibCrypt encryption, you have to put .SBI files in the same folder and rename them the same as your game. For example, single disc directories must look like this:
+
+* RESIDENT EVIL 2.bin
+* RESIDENT EVIL 2.cue
+* RESIDENT EVIL 2.sbi
+
+or
+
+* RESIDENT EVIL 2.chd
+* RESIDENT EVIL 2.sbi
+
+#### Multidisc directories must look like these:
+
+* FINAL FANTASY IX (Germany).m3u
+* FINAL FANTASY IX (Germany) (Disc 1).chd
+* FINAL FANTASY IX (Germany) (Disc 2).chd
+* FINAL FANTASY IX (Germany) (Disc 3).chd
+* FINAL FANTASY IX (Germany) (Disc 4).chd
+* FINAL FANTASY IX (Germany) (Disc 1).sbi
+* FINAL FANTASY IX (Germany) (Disc 2).sbi
+* FINAL FANTASY IX (Germany) (Disc 3).sbi
+* FINAL FANTASY IX (Germany) (Disc 4).sbi
 
 ## Usage
 
