@@ -440,6 +440,12 @@ function Add-GameFile {
     } else {
         Copy-Item -LiteralPath $full -Destination $destination -Force
     }
+    if ($extension -in @('.cue','.chd','.pbp','.iso','.img','.mdf','.bin')) {
+    $sbiPath=Join-Path (Split-Path -Parent $full) ([IO.Path]::GetFileNameWithoutExtension($full)+'.sbi')
+    if (Test-Path -LiteralPath $sbiPath -PathType Leaf) {
+    $null=Add-GameFile $sbiPath $StageDirectory $SourceMap $Visiting
+        }
+    }
     $Visiting.Remove($full)
     return $destinationName
 }
